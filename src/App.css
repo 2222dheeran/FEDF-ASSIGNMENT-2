@@ -1,0 +1,148 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* App-specific styles to match screenshot */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+.container h2 {
+  margin: 0.5rem 0 0.25rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.container h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.dimensions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  margin: 0.5rem 0 1rem;
+}
+
+.dimensions label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.95rem;
+}
+
+.dimensions input[type="number"] {
+  width: 44px;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  text-align: center;
+}
+
+button {
+  background-color: #0b63c6; /* blue button */
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:active { transform: translateY(1px); }
+
+.matrix-area {
+  margin: 0.75rem 0 1.25rem;
+}
+
+table.matrix {
+  margin: 0.5rem auto;
+  border-collapse: separate;
+  border-spacing: 8px;
+}
+
+table.matrix td {
+  padding: 0;
+}
+
+table.matrix input[type="number"] {
+  width: 48px;
+  padding: 6px 4px;
+  text-align: center;
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.calculate-btn {
+  margin-top: 18px;
+  display: inline-block;
+}
+
+.result-matrix td {
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: #fff;
+  border: 1px solid transparent;
+}
+
+.left-column {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.left-column .calculate-btn {
+  margin-left: 0;
+}
+
+/* Small responsive tweak */
+@media (max-width: 640px) {
+  .dimensions { justify-content: center; }
+  .left-column { flex-direction: column; align-items: center; }
+}
